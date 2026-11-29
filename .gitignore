@@ -295,5 +295,4 @@ examples/mq-reactive/src/main/java/co/com/bancolombia/sample/app/config/MQRegist
 /build-cache/
 featured.md
 
-# Release tooling (semantic-release)
 node_modules/
