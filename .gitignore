@@ -294,3 +294,5 @@ examples/mq-reactive/src/main/java/co/com/bancolombia/sample/app/config/MQRegist
 **/SSLContextCreator.java
 /build-cache/
 featured.md
+
+node_modules/
