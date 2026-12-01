@@ -1,5 +1,16 @@
 # Changelog
 
+## [v3.1.7](https://github.com/bancolombia/commons-jms/tree/v3.1.7) (2026-12-01)
+
+[Full Changelog](https://github.com/bancolombia/commons-jms/compare/v3.1.6...v3.1.7)
+
+**Merged pull requests:**
+
+- docs: add the code of conduct and update the maintainers contact email [\#185](https://github.com/bancolombia/commons-jms/pull/185) ([luisgomez29](https://github.com/luisgomez29))
+- fix\(deps\): update dependencies [\#183](https://github.com/bancolombia/commons-jms/pull/183) ([app-toolkit-opensource-innersource[bot]](https://github.com/apps/app-toolkit-opensource-innersource))
+- ci: Update scorecard-action version to v2.5.0 [\#182](https://github.com/bancolombia/commons-jms/pull/182) ([luisgomez29](https://github.com/luisgomez29))
+- fix\(deps\): update dependencies [\#174](https://github.com/bancolombia/commons-jms/pull/174) ([app-toolkit-opensource-innersource[bot]](https://github.com/apps/app-toolkit-opensource-innersource))
+
 ## [v3.1.6](https://github.com/bancolombia/commons-jms/tree/v3.1.6) (2026-10-23)
 
 [Full Changelog](https://github.com/bancolombia/commons-jms/compare/v3.1.5...v3.1.6)
