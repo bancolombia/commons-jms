@@ -60,7 +60,7 @@ subprojects {
 
     dependencyManagement {
         imports {
-            mavenBom 'org.springframework.boot:spring-boot-dependencies:4.2.0'
+            mavenBom 'org.springframework.boot:spring-boot-dependencies:4.2.1'
         }
     }
 
@@ -202,5 +202,5 @@ tasks.register('generateMergedReport', JacocoReport) {
 }
 
 tasks.named('wrapper') {
-    gradleVersion = '9.9.3'
+    gradleVersion = '9.9.4'
 }
